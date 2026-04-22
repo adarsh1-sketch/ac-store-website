@@ -1,0 +1,544 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body{
+    background:#f5f5f5;
+    font-family: 'Poppins', sans-serif;
+}
+.navbar{
+    display: flex;
+    align-items: center;
+    padding: 10px;
+}
+nav{
+    flex: 1;
+    text-align: right;
+}
+nav ul{
+    display: inline-block;
+    list-style-type: none;   
+}
+nav ul li{
+    display: inline-block;
+    margin-right: 20px;   
+}
+a{
+    text-decoration: none;
+    color: #555;
+}
+p{
+    color: #555;
+}
+.container{
+    max-width: 1300px;
+    margin: auto;
+    padding-left: 25px;
+    padding-right: 25px;   
+}
+/*
+.row{
+    display: flex;
+    align-items: center;
+    flex-wrap: wrap;
+    justify-content: space-around;  
+}
+.col-2{
+    flex-basis: 50%;
+    min-width: 300px;
+}
+.col-2img{
+    max-width: 100%;
+    padding: 50px;
+}
+.col-2 h1{
+    font-size: 80px;
+    line-height: 50px;
+    margin: 25px 0;   
+}
+*/
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+}
+
+.hero{
+    position: relative;
+    width:100%;
+    height:568px;   /* banner height */
+    overflow:hidden;
+}
+
+.hero-img{
+    width:100%;
+    height:100%;
+    border-radius:5px;
+    object-fit:cover;   /* keeps correct proportion */
+}
+.hero-text{
+    position:absolute;
+    top:50%;
+    left:8%;
+    transform:translateY(-50%);
+}
+
+.hero-text h1{
+    font-family: Georgia, serif;
+    font-size: 90px;
+    font-weight: bold;
+
+    background: linear-gradient(90deg, #0096ff, black);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+}
+
+.hero-text h1:hover{
+    transform: scale(1.05);
+    transition: 0.5s;
+}
+.hero-text p{
+    font-size:22px;
+    color:black;
+    margin-bottom:20px;
+}
+
+.btn{
+    display:inline-block;
+    padding:12px 30px;
+    background:#ff4d3b;
+    color:white;
+    text-decoration:none;
+    border-radius:30px;
+    transition: background 0.5s;
+}
+.btn:hover{
+    background: #563434;
+}
+
+.header .row{
+    margin-top: 50px;
+}
+/*
+.categories{
+    margin: 40px 0;
+}
+
+.row{
+    display:flex;
+    justify-content:space-between;
+    flex-wrap:wrap;
+}
+
+.col-3{
+    flex-basis:23%;
+    text-align: center;
+}
+
+.col-3 img{
+    width:100%;
+    border-radius:8px;
+}
+
+
+*/
+/* SERVICES TITLE */
+
+.services-title{
+    text-align:center;
+    margin:60px 0 40px;
+}
+
+.services-title h2{
+    font-size:30px;
+}
+
+/* SERVICES SECTION */
+
+.categories{
+    width:100%;
+}
+
+.categories .container{
+    max-width:1300px;
+    margin:auto;
+}
+
+.row{
+    display:flex;
+    flex-wrap:wrap;
+    justify-content:space-between;
+}
+
+.col-3{
+    flex-basis:48%;
+    margin-bottom:30px;
+}
+
+.col-3 img{
+    width:100%;
+    border-radius:10px;
+/*    transition: transform 0.5s;*/
+}
+/*
+.col-3 img:hover{
+    transform: scale(1.05);
+}
+*/
+
+/*        ---------products---------*/
+
+
+.row{
+    display:flex;
+    flex-wrap:wrap;
+    justify-content:center;   /* center items instead of pushing them apart */
+    gap:30px;                 /* control the space */
+}
+
+.col-4{
+    flex-basis:40%;   /* 2 products per row */
+    text-align:center;
+/*    margin-bottom:40px;*/
+}
+.col-4 img{
+    width:60%;
+    display:block;
+    margin:auto;
+}
+.col-4 img:hover{
+    transform:scale(1.05);
+    transition:0.5s;
+}
+
+.rating i{
+    color:#ff523b;
+    font-size:16px;
+}
+.title{
+    text-align: center;
+    margin: 70px 0;   /* space top and bottom */
+    position: relative;
+    font-size: 30px;
+}
+.title::after{
+    content: '';
+    background: #ff523b;
+    width: 80px;
+    height: 4px;
+    border-radius: 5px;
+    position: absolute;
+    bottom: -10px;
+    left: 50%;
+    transform: translateX(-50%);
+}
+h5{
+    color: #555;
+    font-weight: normal;
+}
+.col-4 p{
+    font-size: 14px;
+}
+.col-4:hover{
+    transform: translateY(-5px);
+}
+
+/*----------location----------*/
+
+
+
+.location{
+    margin-top:70px;
+}
+
+.map{
+    margin-top:30px;
+    margin-bottom:10px;
+}
+
+.map iframe{
+    border-radius:10px;
+    width:100%;
+    height:450px;
+}
+
+/*------------brands-----------*/
+
+
+.brands{
+    margin: 120px auto;  
+}
+.col-5{
+    width: 130px
+}
+.col-5 img{
+    width: 70%;
+    cursor: pointer;
+    filter: grayscale(100%)
+    
+}
+.col-5 img:hover{
+    filter: grayscale(0)
+}
+
+/*-----------footer--------*/
+
+.footer{
+    background:#444444;
+    color:#8a8a8a;
+    font-size:14px;
+    padding:30px 0 10px;
+     margin-top:20px;
+}
+
+.footer p{
+    color:#e0e0e0;
+}
+
+.footer h3{
+    color:#fff;
+    margin-bottom:20px;
+}
+
+.footer ul li{
+    list-style:none;
+    color:#8a8a8a;
+}
+
+.footer-col-1, .footer-col-3, .footer-col-4{
+    min-width:250px;
+    margin-bottom:20px;
+}
+
+.footer-col-1{
+    flex-basis:30%;
+}
+
+.footer-col-3 a{
+    color:#8a8a8a;   /* grey text */
+    text-decoration:none;
+}
+.footer-col-4 a{
+    color:#8a8a8a;   /* grey text */
+    text-decoration:none;
+}
+
+.footer-col-4 a:hover{
+    color:#8a8a8a;   /* stay grey even when hover */
+}
+.fa-phone,
+.fa-facebook,
+.fa-instagram,
+.fa-whatsapp{
+    color:#b5b5b5;
+}
+.footer hr{
+    border: none;
+    background: #b5b5b5;
+    height: 1px;
+    margin: 20px 0;
+}
+.copyright{
+    font-size: 11px;
+}
+
+.menu-icon{
+    width: 28px;
+    margin-left: 10px;
+    display: none;
+}
+
+
+/*----------media query for menu---------*/
+
+
+
+@media only screen and (max-width: 800px){
+
+    nav ul{
+        position: absolute;
+        top: 70px;
+        left: 0;
+        background: #333;
+        width: 100%;
+        overflow: hidden;
+        z-index: 1000;   /* add this */
+        transition: max-height 0.5s;
+    }
+
+    nav ul li{
+        display: block;
+        margin-right: 50px;
+        margin-top: 10px;
+        margin-bottom: 10px;
+    }
+
+    nav ul li a{
+        color: white;
+    }
+
+    .menu-icon{
+        display: block;
+        cursor: pointer;
+    }
+}
+/*
+
+-----------all products--------------
+*/
+
+
+
+.row-2{
+    justify-content: space-between;
+    margin: 50px 200px;
+}
+select{
+    border: 1px solid #ff523b;
+    padding: 5px;
+}
+select:focus{
+    outline: none;
+}
+
+.page-btn{
+    margin:40px 0;
+    text-align:center;
+}
+
+.page-btn span{
+    display:inline-block;
+    border:1px solid #ff523b;
+    margin-left:10px;
+    width:40px;
+    height:40px;
+    text-align:center;
+    line-height:40px;
+    cursor:pointer;
+}
+
+.page-btn span:hover{
+    background: #ff523b;
+    color: white;
+}
+
+.whatsapp-btn{
+    display:inline-block;
+    background:#25D366;
+    color:white;
+    padding:10px 25px;
+    margin-top:20px;
+    border-radius:25px;
+    text-decoration:none;
+    font-size:16px;
+}
+
+.whatsapp-btn:hover{
+    background:#1ebe5d;
+}
+
+/*-------------single product details----------*/
+
+
+.single-products{
+    margin: 80px;
+}
+.single-products .col-2{
+    padding: 20px;
+    
+}
+.single-products h4{
+    margin: 20px 0;
+    font-size: 22px;
+    font-weight: bold;
+}
+.single-products select{
+    display: block;
+    padding: 10px;
+    margin: 20px;
+}
+.single-products .fa{
+    color: #ff523b;
+    margin-left: 10px;
+}
+
+.small-img-row{
+    display: flex;
+    justify-content: space-between;
+}
+.small-img-col{
+    flex-basis: 24%;
+    cursor: pointer;
+}
+
+/*------------contact----------*/
+
+
+
+.contact-section{
+margin-top:50px;
+}
+
+.contact-section p{
+margin:10px 0;
+}
+
+.contact-section a{
+text-decoration:none;
+color:#555;
+}
+
+.contact-section i{
+margin-right:8px;
+}
+
+/* About Section */
+
+.about-section{
+    padding:60px 0;
+    background:#f5f5f5;
+    text-align:center;
+}
+
+.about-section h2{
+    font-size:32px;
+    margin-bottom:15px;
+}
+
+.about-text{
+    max-width:700px;
+    margin:auto;
+    color:#555;
+    margin-bottom:40px;
+}
+
+.about-col{
+    flex-basis:23%;
+    text-align:center;
+}
+
+.about-col img{
+    width:100%;
+    height:200px;
+    object-fit:cover;
+    border-radius:8px;
+}
+
+.about-col h3{
+    margin-top:15px;
+}
+
+.about-col p{
+    font-size:14px;
+    color:#555;
+}
+
+
+/*---------media query for less than 600 screen size-------*/
+
+@media only screen and (max-width: 600px)
+    
+
+
